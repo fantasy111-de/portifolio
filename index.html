@@ -7,146 +7,183 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!--Área de trabalho-->
+    <div class="boot-screen">
+        <div class="boot-text">Win 95</div>
+        <div class="boot-text">Inicializando sistema...</div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
     <div class="desktop">
-        <div class="icon" onclick="openWindow('projects')">
-            <img src="./img/windows-98-icon-pack-69.png" alt="Projetos">
-            <p class="projetos">Projetos</p>
-        </div>
-        <div class="icon" onclick="openWindow('social')">
-            <img src="./img/tumblr_78e5e1fb87d13924b0a4b410d131b930_1afa8a31_540.png" alt="Redes Sociais">
-            <p class="social">Redes Sociais</p>
-        </div>
         <div class="icon" onclick="openWindow('about')">
             <img src="./img/png-clipart-gray-computer-windows-95-computer-icons-windows-3-1x-laptop-cpu-electronics-rectangle-thumbnail-removebg-preview.png" alt="Sobre Mim">
             <p class="about">Sobre Mim</p>
         </div>
-        <div class="icon" onclick="openWindow('music')">
-            <img src="./img/519993-middle-removebg-preview.png" alt="music">
-            <p class="music">Player</p>
+        <div class="icon" onclick="openWindow('skills')">
+            <img src="img\windows-98-icon-pack-69.png">
+            <p class="skills">Habilidades</p>
         </div>
+          <div class="icon" onclick="openWindow('projects')">
+            <img src="./img/windows-98-icon-pack-69.png" alt="Projetos">
+            <p class="projetos">Projetos</p>
+        </div>
+      
+        <div class="icon" onclick="openWindow('social')">
+            <img src="./img/tumblr_78e5e1fb87d13924b0a4b410d131b930_1afa8a31_540.png" alt="Redes Sociais">
+            <p class="social">Redes Sociais</p>
+        </div>
+   
     </div>
-    <!--Janelas-->
-    <!--Janela sobre mim-->
     <div id="window-about" class="window">
         <div class="title-bar">
             <img src="./img/png-clipart-gray-computer-windows-95-computer-icons-windows-3-1x-laptop-cpu-electronics-rectangle-thumbnail-removebg-preview.png" alt="Sobre Mim" class="sobre-mim">
             <span class="about-me">Sobre mim</span>
             <button class="close" onclick="closeWindow('about')">X</button>
         </div>
-    <div class="content">
-        <h2 class="eu">Quem sou eu?</h2>
-        <h3>Desenvolvedora FullStack Jr</h3>
-    
-        <p>Sou uma pessoa responsável e dedicada, em busca da minha primeira oportunidade no mercado de trabalho.</p>
-    
-        <p>Tenho me especializado em desenvolvimento web e mobile, adquirindo conhecimentos em:</p>
-        <ul>
-         <li>Front-end: HTML, CSS, JavaScript</li>
-          <li>Back-end: Python (Django) e Node.js</li>
-        </ul>
-    
-        <p>Além disso, estou aprendendo sobre desenvolvimento mobile utilizando o Ionic Framework e desenvolvendo habilidades em UX/UI Design, focando na criação de interfaces intuitivas e funcionais.</p>
-    
-        <p>Estou familiarizado com conceitos de:</p>
-         <ul>
-            <li>API RESTful</li>
-            <li>Bancos de dados</li>
-            <li>Versionamento de código com Git</li>
-         </ul>
-    
-        <p>Meu objetivo é aprender a desenvolver soluções eficientes e escaláveis, sempre alinhadas às necessidades dos usuários. Estou em constante atualização para oferecer serviços de qualidade e inovação.</p>
+        <div class="content">
+        <h2>Sobre Mim</h2>
+                <p>Olá! 👋 Sou uma desenvolvedora e designer apaixonada por criar experiências únicas na web.</p>
+                <p>Especializada em front-end com foco em interfaces criativas e nostálgicas, programação mobile e na criação de designs impactantes para seu negócio.</p>
+       </div>
     </div>
-
-    </div>
-    <div id="window-social" class="window">
+    <div id="window-skills" class="window">
         <div class="title-bar">
-            <img src="./img/tumblr_78e5e1fb87d13924b0a4b410d131b930_1afa8a31_540.png" alt="Redes Sociais" class="sociais">
-            <span class="redes-sociais">Redes Sociais</span>
-            <button class="close" onclick="closeWindow('social')">X</button>
+            <img src="img\windows-98-icon-pack-69.png" alt="Habilidades" class="skills-icon">
+            <span class="skills-title">Habilidades</span>
+            <button class="close" onclick="closeWindow('skills')">X</button>
         </div>
         <div class="content">
-                <img src="./img/25231.png" alt="github" class="github">
-                <p class="link"><a href="https://github.com/fantasy111-de">Github</a></p>
-                <img src="./img/174857.png" alt="linkedin" class="linkedin">
-                <p class="link"><a href="https://www.linkedin.com/in/viviane-cunico/">Linkedin</a></p>
-                <img src="./img/1384063.png" alt="instagram" class="instagram">
-                <p class="link"><a href="https://instagram.com/agittpunkt_">Instagram</a></p>
-      
+            <h2>Habilidades</h2>
+            
+            <div class="section-tabs">
+                <button class="tab-button active" onclick="switchTab('dev-skills')">Desenvolvimento</button>
+                <button class="tab-button" onclick="switchTab('design-skills')">Design</button>
+            </div>
+
+            <div id="dev-skills" class="tab-content active">
+                <p><strong>Front-end:</strong> HTML5, CSS3, JavaScript, React, Vue.js, TypeScript</p>
+                <p><strong>Back-end:</strong> Node.js, Express, Python, REST APIs</p>
+                <p><strong>Database:</strong> MongoDB, PostgreSQL, Firebase</p>
+                <p><strong>Ferramentas:</strong> Git, GitHub, VS Code, npm, Webpack</p>
+                <p><strong>Outros:</strong> Responsive Design, Web Animations, Performance Optimization</p>
+            </div>
+
+            <div id="design-skills" class="tab-content">
+                <p><strong>UI/UX:</strong> Figma, Adobe XD, Sketch, Prototyping</p>
+                <p><strong>Design Gráfico:</strong> Photoshop, Illustrator, After Effects</p>
+                <p><strong>Especialidades:</strong> Pixel Art, Design Retrô, Motion Design</p>
+                <p><strong>Metodologias:</strong> Design Thinking, User Research, Wireframing</p>
+                <p><strong>Acessibilidade:</strong> WCAG, Inclusive Design, Color Theory</p>
+            </div>
+
         </div>
     </div>
     <div id="window-projects" class="window">
         <div class="title-bar">
             <img src="./img/windows-98-icon-pack-69.png" alt="Projetos" class="winprojects">
-            <span class="title">Projetos</span>
+            <span class="projects-title">Projetos</span>
             <button class="close" onclick="closeWindow('projects')">X</button>
         </div>
         <div class="content">
-            <h3>Linguagem C</h3>
-            <ul>
-                <li><a href="https://github.com/fantasy111-de/Postura-e-Bem-Estar">Postura e Bem-Estar</a></li>
-                <li><a href="https://github.com/fantasy111-de/button-led-rgb">Botão LED RGB</a></li>
-            </ul>
-            <h3>Análise de Dados</h3>
-            <ul>
-                <li><a href="https://colab.research.google.com/drive/1PQ8Xp0K6TvOsMFkwlyBaPiKTGbuYQfSK#scrollTo=JaBr_LIxTqQE">Análise de Dados de Eleições</a></li>
-            </ul>
-            <h3>Desenvolvimento Web</h3>
-            <ul>
-                <li><a href="https://fantasy111-de.github.io/CestaCheia/">CestaCheia</a></li>
-                <li><a href="https://fantasy111-de.github.io/web-formulario/">CestaCheia</a></li>
-                <li><a href="https://fantasy111-de.github.io/web-atividade01/">Web Todo</a></li>
-                <li><a href="https://fantasy111-de.github.io/web-contador-de-cliques/">Web Todo 2</a></li>
-            </ul>
-            <h3>Protótipos</h3>
-            <ul>
-                <li><a href="https://www.figma.com/proto/8UYr3FYXQrd8OxGstC8Igd/SIGAA?node-id=469-280&p=f&m=draw&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1">Protótipo 1</a></li>
-                <li><a href="https://www.figma.com/proto/CUjrS6Mq2XAM2tfMo3k9XM/StudySphere?node-id=65-6">Protótipo 2</a></li>
-                <li><a href="https://www.figma.com/proto/ND53lPknpv9PR3tS3LmjMP/CestaCheia?node-id=294-368&p=f&m=draw&scaling=scale-down&content-scaling=fixed&page-id=0%3A1">Protótipo 3</a></li>
-            </ul>
-            <h3>APIs</h3>
-            <ul>
-                <li><a href="https://fantasy111-de.github.io/webII-API/">API de Produtos (front)</a></li>"
-                <li><a href="https://github.com/fantasy111-de/webII-API">Repositório</a></li>
-                <li><a href="https://github.com/fantasy111-de/eng.software">API de Produtos 2</a></li>
-                <li><a href="https://github.com/fantasy111-de/api-django">API de Produtos 3</a></li>
-            </ul>
-            <h3>Python</h3>
-            <ul>
-                <li><a href="https://github.com/fantasy111-de/ia-analise-de-dados">Análise de Dados com IA</a></li>
-                <li><a href="https://github.com/fantasy111-de/ia-buscasequencial">Busca Sequencial com IA</a></li>
-                <li><a href="https://github.com/fantasy111-de/ia-caixeiro-viajante">Caixeiro Viajante com IA</a></li>
-                <li><a href="https://github.com/fantasy111-de/ia-kruskal">Kruskal com IA</a></li>
-                <li><a href="https://github.com/fantasy111-de/ia-prim">Dijkstra com IA</a></li>
+            <h2>Projetos</h2>
+            <div class="project-item">
+                <div class="project-title" onclick="openLink('https://fantasy111-de.github.io/CestaCheia/')">🎮 CestaCheia</div>
+                <div class="project-desc">Site de delivery de supermercado com interface amigável e sistema de pagamento integrado.</div>
+            </div>
+            <div class="project-item">
+                <div class="project-title">📱 Routine Tracker com Ionic (Em construção)</div>
+                <div class="project-desc">Aplicativo móvel para acompanhamento de rotinas diárias, desenvolvido com Ionic Framework.</div>
+            </div>
+            <div class="project-item">
+                <div class="project-title">🎵 Vinyl Player (Em construção)</div>
+                <div class="project-desc">Player de música com visual retrô, inspirado em toca-discos de vinil.</div>
+            </div>
+            <div clas="project-item">
+                <div class="project-title" onclick="openLink('https://github.com/fantasy111-de/api-django')">API administrativa com Django</div>
+                <div class="project-desc">API administrativa desenvolvida com Django, focada em cadastro de produtos.</div>
+            </div>
+            <div class="project-item">
+                <div class="project-title" onclick="openLink('link do projeto no github')">InclusivaEdu</div>
+                <div class="project-desc">Projeto de inclusão educacional, com foco em acessibilidade, integração e recursos para estudantes com necessidades especiais.</div>
+            </div>
         </div>
     </div>
-    <div id="window-music" class="window">
+    <div class="window" id="contact" style="top: 180px; left: 350px;">
         <div class="title-bar">
-            <img src="./img/519993-middle-removebg-preview.png" alt="music" class="winmusic">
-            <span class="title">Music Player</span>
-            <button class="close" onclick="closeWindow('music')">X</button>
+            <div class="title-bar-text">Contato.exe</div>
+            <div class="title-bar-controls">
+                <button onclick="closeWindow('social')">✕</button>
+            </div>
         </div>
-        <div class="content">
-            <h3 class="song-title">Esperanza</h3>
-            <p class="song-artist">Hermanos Gutierrez</p>
+        <div class="window-body">
+            <h2>Entre em Contato</h2>
+            <p>📧 <strong>Email:</strong> vicunico6866@gmail.com</p>
+            <p><img class="social-icon" src="img\174857.png"> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/viviane-cunico/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/viviane-cunico/</a></p>
+            <p><img class="social-icon" src="img\25231.png"> <strong>GitHub:</strong> <a href="https://github.com/fantasy111-de/" target="_blank" rel="noopener noreferrer">https://github.com/fantasy111-de</a></p>
+            <p><img class="social-icon" src="img\51916.png"> <strong>Behance:</strong> <a href="https://www.behance.net/vivianecunico" target="_blank" rel="noopener noreferrer">https://www.behance.net/vivianecunico</a></p>
+            <p><img class="social-icon" src="img\1384063.png"> <strong>Instagram:</strong> <a href="https://instagram.com/agittpunkt_" target="_blank" rel="noopener noreferrer">@agittpunkt_</a></p>
+            <p style="margin-top: 20px;">Fique à vontade para me enviar uma mensagem! Adoro conversar sobre projetos criativos, desenvolvimento web e designs. 🎮✨</p>
+
         </div>
-        <div class="controls">
-            <button class="button" onclick="prevTrack()">⏮</button>
-            <button class="button" onclick="togglePlayPause()">▶</button>
-            <button class="button" onclick="nextTrack()">⏭</button>
-        </div>
-        <div class="player-source">Player: Windows 95</div>
-        <audio id="audioPlayer">
-            <source src="./music.mpeg" type="audio/mpeg">
-        </audio>
     </div>
+        
+
+     <!-- Start Menu -->
+    <div class="start-menu" id="start-menu">
+        <div class="start-menu-header">RetroOS</div>
+        <div class="start-menu-item" onclick="openWindowFromMenu('about')">
+            <span>👤</span>
+            <span>Sobre.exe</span>
+        </div>
+        <div class="start-menu-item" onclick="openWindowFromMenu('dev-projects')">
+            <span>💻</span>
+            <span>Desenvolvimento</span>
+        </div>
+        <div class="start-menu-item" onclick="openWindowFromMenu('design-projects')">
+            <span>🎨</span>
+            <span>Design</span>
+        </div>
+        <div class="start-menu-item" onclick="openWindowFromMenu('music-player')">
+            <span>🎵</span>
+            <span>Music Player</span>
+        </div>
+        <div class="start-menu-item" onclick="openWindowFromMenu('skills')">
+            <span>⚡</span>
+            <span>Skills</span>
+        </div>
+        <div class="start-menu-item" onclick="openWindowFromMenu('contact')">
+            <span>📧</span>
+            <span>Contato</span>
+        </div>
+    </div>
+
+    <!-- Taskbar -->
     <div class="taskbar">
-        <button class="start">
-            <img src="./img/png-transparent-windows-95-windows-98-computer-icons-microsoft-text-rectangle-logo-thumbnail-removebg-preview.png" alt="icon" class="win95">
+        <button class="start-button" onclick="toggleStartMenu()">
+           <img src="./img/png-transparent-windows-95-windows-98-computer-icons-microsoft-text-rectangle-logo-thumbnail-removebg-preview.png" alt="icon" class="win95">
             Iniciar
         </button>
-        <div class="clock" id="clock">00:00:00</div>
-    </div>
+        
+        <div class="social-icons">
+           <div class="social-icon" onclick="openLink('https://github.com/fantasy111-de')" title="GitHub">
+                <img src="img/25231.png" alt="github" class="github">
+            </div>
+            <div class="social-icon" onclick="openLink('https://www.linkedin.com/in/viviane-cunico/')" title="LinkedIn">
+                <img src="img/174857.png" alt="linkedin" class="linkedin">
+            </div>
+            <div class="social-icon" onclick="openLink('https://instagram.com/agittpunkt_')" title="instagram">
+               <img src="img/1384063.png" alt="instagram" class="instagram">
+            </div>
+            <div class="social-icon" onclick="openLink('https://www.behance.net/vivianecunico')" title="Behance">
+                <img src="img/51916.png" alt="behance" class="behance">
+            </div>
+            <div class="social-icon" onclick="openLink('mailto:vicunico6866@gmail.com')" title="Email">
+                <div class="email-icon">📧</div>
+            </div>
+        </div>
+
+
+    <div class="clock" id="clock">00:00</div>
     <script src="script.js"></script>
 </body>
 </html>
